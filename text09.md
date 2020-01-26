@@ -1,1 +1,1 @@
-[home](wiki) > Front05 HTMLとCSSでサイトを作成していく
+[home](./) > Front05 HTMLとCSSでサイトを作成していく
